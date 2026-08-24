@@ -1,9 +1,9 @@
 name: totp_kit
 description: >
   Framework-agnostic TOTP/HOTP/Steam Guard code generation, otpauth:// URI
-  parsing, and an OtpAccount model — the core authenticator logic extracted
-  from the Vault app, with a single dependency (package:crypto).
-version: 0.1.0
+  parsing, and an OtpAccount model, with a single dependency on
+  package:crypto.
+version: 0.1.1
 homepage: https://github.com/pk-the-dev/totp_kit
 repository: https://github.com/pk-the-dev/totp_kit
 
